@@ -1,41 +1,30 @@
 # Hi there 👋, I'm Bao
 
-## 🤖 I don't write code — I write prompts. Claude Code writes code
+<div align="left">
+  <a href="https://gitranks.com/profile/baotoq">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"
+        srcset="https://gitranks.com/badge/user/baotoq/profile-card.svg?theme=dark">
+      <img
+        src="https://gitranks.com/badge/user/baotoq/profile-card.svg?theme=light"
+        alt="baotoq on GitRanks"
+        width="500">
+    </picture>
+  </a>
 
-### 🧑‍💻 My Daily Workflow
+  <br />
 
-<pre>
-☕ Coffee
-📝 Write prompt
-🤖 Claude Code cooks
-👀 Review mass diffs
-✅ "Looks good to me"
-☕ More coffee
-🔁 Repeat
-</pre>
-
-### 📊 How I Spend My Time
-
-<pre>
-Explaining what I want for the 5th time   ████░░░░░░░░░░░░░  25%
-Alt-tabbing while AI "Thinking..."        ████████░░░░░░░░░  45%
-Pretending to understand diffs            ███░░░░░░░░░░░░░░  15%
-Blindly approving diffs                   ██░░░░░░░░░░░░░░░  10%
-Actually coding                           █░░░░░░░░░░░░░░░░   5%
-</pre>
-
-## ⚡ Favorite Languages
-
-![Top Langs](./profile/top-langs.svg)
-![Baotoq's WakaTime stats](./profile/wakatime.svg)
-
-## :octocat: GitHub contributions
-
-![Baotoq's GitHub stats](./profile/stats.svg)
-
-## :heart: My Pet Project
-
-![Baotoq's Pet Project](./profile/micro-commerce.svg)
+  <a href="https://certdirectory.io/profile/bao-to-quoc?utm_source=github&utm_medium=readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"
+        srcset="https://certdirectory.io/badge/bao-to-quoc.svg?style=card&theme=dark">
+      <img
+        src="https://certdirectory.io/badge/bao-to-quoc.svg?style=card"
+        alt="Bao To on CertDirectory"
+        width="500">
+    </picture>
+  </a>
+</div>
 
 ## 📫 How to reach me
 
