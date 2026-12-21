@@ -12,22 +12,12 @@
 
 ## 🏅 Certifications
 
-<table>
-<tr>
-<td align="center" valign="bottom">
-<a href="https://www.cncf.io/training/kubestronaut/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.baotoq.dev/cert-badges/kubestronaut-dark.png"><img src="https://www.baotoq.dev/cert-badges/kubestronaut-light.png" alt="Kubestronaut" height="80"></picture></a>
-<br><sub>KUBESTRONAUT</sub>
-</td>
-<td align="center" valign="bottom">
-<a href="https://www.credly.com/badges/e4f7677d-0258-4ed5-bc97-8fd8b737c15e"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.baotoq.dev/cert-badges/cks-dark.png"><img src="https://www.baotoq.dev/cert-badges/cks-light.png" alt="CKS" height="56"></picture></a>
-<a href="https://www.credly.com/badges/ebe7f7c7-c6ee-40ff-9285-c86806e156c7"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.baotoq.dev/cert-badges/cka-dark.png"><img src="https://www.baotoq.dev/cert-badges/cka-light.png" alt="CKA" height="56"></picture></a>
-<a href="https://www.credly.com/badges/fd3889a3-c9db-4f17-8c5a-05d0a9bfcd03"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.baotoq.dev/cert-badges/ckad-dark.png"><img src="https://www.baotoq.dev/cert-badges/ckad-light.png" alt="CKAD" height="56"></picture></a>
-<a href="https://www.credly.com/badges/31a1f7f3-9f7b-4d83-891f-e6859e4c3454"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.baotoq.dev/cert-badges/kcsa-dark.png"><img src="https://www.baotoq.dev/cert-badges/kcsa-light.png" alt="KCSA" height="56"></picture></a>
-<a href="https://www.credly.com/badges/78ac6d26-cc9c-4c33-a44f-eb17f044ae7f"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.baotoq.dev/cert-badges/kcna-dark.png"><img src="https://www.baotoq.dev/cert-badges/kcna-light.png" alt="KCNA" height="56"></picture></a>
-<br><sub>KUBERNETES</sub>
-</td>
-</tr>
-</table>
+<a href="https://www.baotoq.dev/#certifications">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.baotoq.dev/certifications-dark.svg">
+    <img src="https://www.baotoq.dev/certifications-light.svg" alt="Certifications: Kubestronaut, CKS, CKA, CKAD, KCSA, KCNA">
+  </picture>
+</a>
 
 ## 🛠️ Skills
 
