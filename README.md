@@ -12,7 +12,7 @@
 
 ## 🏅 Certifications
 
-<a href="https://www.baotoq.dev/#certifications">
+<a href="https://www.credly.com/users/baotoq">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://www.baotoq.dev/certifications-dark.svg">
     <img src="https://www.baotoq.dev/certifications-light.svg" alt="Certifications: Kubestronaut, CKS, CKA, CKAD, KCSA, KCNA">
